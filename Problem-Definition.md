@@ -5,5 +5,27 @@ In need of a automatic cup crushing machine to dispose the used cups at a cafete
 
  Table 1: Question and answer
 
-|Sl.No|Questions|answer|Objective/Function/Constraint|
-|-----|---------|------|-----------------------------|
+| Sl.No |        Questions              |            answer            |     Objective/Function/Constraint     |
+|-------|-------------------------------|------------------------------|---------------------------------------|
+|1.|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
+|2.|Machine should be fixed or portable?|The Machine should be portable|	Objective|
+|3.|What should be the maximum weight of Machine?|Less than 3kgs|Constraint|
+|4.|What should be the Size of Machine?|Dimensions : 2ft X 2ft X 2ft|Constraint|
+|5.|How many cups should be crushed per minute?|At least 5 cups per minute|	Constraint|
+|6.|What should be the size of the cup to be crushed?|less than 1ft X 0.5ft| Constraint|
+|7.|Should the machine be user friendly?|Yes|	Objective|
+|8.|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the cup| Function|
+|9.|How much machine can cost?|Try to make it within Rs 4000|	Constraint|
+
+## 1.2 Basic Survey and requirements
+
+Table 2: Observation from a literature survey
+| Sl.No |        Observation from Surveys             |     Requirements           |   
+|-------|---------------------------------------------|----------------------------|
+|1.|Weight of Machine|It should be easy to carry and transportable|
+|2.|No of operations|The machine should work fine for at least 8 to 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|No of cups to be crushed	|The machine should crush 5 cups per minute|
+|5.|Materials to be used	|Materials used to build, must be non toxic and light weight|
+
+
