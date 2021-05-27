@@ -6,3 +6,4 @@ In need of a automatic cup crushing machine to dispose the used cups at a cafete
  Table 1: Question and answer
 
 |Sl.No|Questions|answer|Objective/Function/Constraint|
+|-----|---------|------|-----------------------------|
