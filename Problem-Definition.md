@@ -85,3 +85,9 @@ Step 1: Prepare a list of design functions
 |08|display that the cup is crushed|
 |09|move it to the dustbin|
 |10|display that  the work is done|
+
+
+## Problem definition version 1.3 :-
+
+Design a automatic cup crushing machine, which is able to do accurate and hygienic crushing process, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to crush at least 5 cups per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously. Machine should indicate the user before and after crushing process is completed and should not do crushing in case if no cup is placed.(Sense the cup and it's size).
+
