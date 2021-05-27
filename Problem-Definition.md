@@ -28,4 +28,15 @@ Table 2: Observation from a literature survey
 |4.|No of cups to be crushed	|The machine should crush 5 cups per minute|
 |5.|Materials to be used	|Materials used to build, must be non toxic and light weight|
 
+## 1.3 Identifying Client's Objectives
+ Step 1: Prepare a list of design objectives
 
+Table 3: Objectives identified
+
+|Sl.No|Objectives|
+|-----|----------|
+|01|Machine should be automatic|
+|02|Machine should be portable|
+|03|Machine should be hygienic|
+|04|Machine should be User-friendly|
+|05|Machine should be easily recyclable |
