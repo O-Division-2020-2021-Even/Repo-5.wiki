@@ -40,3 +40,25 @@ Table 3: Objectives identified
 |03|Machine should be hygienic|
 |04|Machine should be User-friendly|
 |05|Machine should be easily recyclable |
+
+## Problem definition version 1.1 :-
+
+Design a automatic cup crusher machine,it should be portable and user-friendly, which is able to do accurate cup crushing, the cost should be minimum and should be easily recyclable.
+
+## 1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+
+ Table 4: Identified Constraints
+
+|Sl.No|Constraints|
+|-----|-----------|
+|01|Machine should be less weighted.|
+|02|	Dimensions 8 cubic ft|
+|03|	Machine should crush at least 5 cups per minute.|
+|04|	Cups of maximum 1ft X 0.5ft should be crushed.|
+|05|	Machine should crush one cup at a time.|
+|06|	The machine should work for 3 to 4 HRS continuously.|
+|07|	Machine should be durable for 8 to 10 uses.|
+|08|	It must be made up of non-toxic material.|
+|09|	Cost of the machine should be within Rs-4000|
