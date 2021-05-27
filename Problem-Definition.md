@@ -62,3 +62,26 @@ Step 1: Prepare a list of design constraints
 |07|	Machine should be durable for 8 to 10 uses.|
 |08|	It must be made up of non-toxic material.|
 |09|	Cost of the machine should be within Rs-4000|
+
+## Problem definition version 1.2 :-
+
+Design a automatic cup crushing machine, which is able to do accurate and hygienic crushing process, it should be portable and user friendly.Machine must not exceed the volume of 8 cubic feets , should be able to crush atleast 5 cups per minute, budget to build should not exceed Rs. 4000 and it should work for 3 to 4 hours continuously.
+
+## 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+          Table 5: Identified Functions
+
+|Sl.No|Functions  |
+|-----|-----------|
+|01|display the material of cups it can crush|
+|02|display the size limits of cups it can crush|
+|03|Sense the cup|
+|04|tell error in positioning the cup|
+|05|sense the hand and tell to remove the hand|
+|06|display cups will be crushed in 5 sec|
+|07|crush the cup|
+|08|display that the cup is crushed|
+|09|move it to the dustbin|
+|10|display that  the work is done|
